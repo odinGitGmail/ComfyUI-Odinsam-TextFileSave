@@ -1,0 +1,19 @@
+[project]
+name = "odinsam-textfilesave"
+description = "Save text to a file. An optional image or video input supplies the source filename."
+version = "0.1.0"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/odinGitGmail/ComfyUI-Odinsam-TextFileSave"
+"Bug Tracker" = "https://github.com/odinGitGmail/ComfyUI-Odinsam-TextFileSave/issues"
+
+[tool.comfy]
+PublisherId = "odinsam-cn"
+DisplayName = "OdinSam TextFileSave"
+includes = []
